@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #3c0d0d;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+
+    header .logo span {
+      margin-left: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      background-color: #f9a825;
+      border-radius: 30px;
+    }
+
+    .main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px;
+    }
+
+    .main-text {
+      max-width: 500px;
+    }
+
+    .best-coffee {
+      font-family: 'Pacifico', cursive;
+      font-size: 24px;
+      color: #f9a825;
+      margin-bottom: 10px;
+    }
+
+    .main-text h1 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .main-text p {
+      color: #ddd;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .btn-primary {
+      background-color: #f9a825;
+      color: black;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: white;
+      border: 2px solid white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: burlywood;
+    }
+
+    .main img {
+      width: 600px;
+    }
+
+    @media (max-width: 768px) {
+      .main {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .main img {
+        margin-top: 50px;
+        width: 85%;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    #about {
+      background-color: #f8f4f2;
+      padding: 60px 20px;
+    }
+
+    .about-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .about-image img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .about-text {
+      max-width: 500px;
+      text-align: center;
+    }
+
+    .about-text h2 {
+      font-size: 28px;
+      color: #2d2d2d;
+      margin-bottom: 10px;
+    }
+
+    .underline {
+      height: 4px;
+      width: 50px;
+      background-color: #f9a825;
+      margin: 0 auto 20px;
+    }
+
+    .about-text p {
+      color: #555;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .social-icons {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #2d2d2d;
+    }
+
+    .social-icons i {
+      margin: 0 10px;
+      cursor: pointer;
+    }
+
+    #menu {
+      background-color: #1f1f1f;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .menu-section h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .menu-section .underline {
+      width: 50px;
+      height: 4px;
+      background-color: #f9a825;
+      margin: 0 auto 40px;
+    }
+
+    .menu-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .menu-card {
+      max-width: 300px;
+      padding: 10px;
+    }
+
+    .menu-card img {
+      width: 100%;
+      max-width: 220px;
+      height: 300px;
+      margin-bottom: 15px;
+    }
+
+    .menu-card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .menu-card p {
+      color: #ccc;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    #testimonials {
+      background-color: #fdf7f3;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .testimonial-section h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .underline {
+      width: 50px;
+      height: 4px;
+      background-color: #f9a825;
+      margin: 0 auto 40px;
+    }
+
+    .testimonial-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    .testimonial-card {
+      max-width: 220px;
+      text-align: center;
+    }
+
+    .testimonial-card img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .testimonial-card h3 {
+      margin-bottom: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #111;
+    }
+
+    .testimonial-card p {
+      font-size: 14px;
+      color: #444;
+      font-style: italic;
+    }
+
+    .arrow {
+      font-size: 30px;
+      color: #d49200;
+      cursor: pointer;
+      user-select: none;
+      padding: 10px;
+    }
+
+    .arrow.left {
+      position: absolute;
+      left: 0;
+    }
+
+    .arrow.right {
+      position: absolute;
+      right: 0;
+    }
+
+    .dots {
+      margin-top: 30px;
+    }
+
+    .dot {
+      display: inline-block;
+      height: 10px;
+      width: 10px;
+      background-color: #ddd;
+      border-radius: 50%;
+      margin: 0 5px;
+    }
+
+    .dot.active {
+      background-color: #f9a825;
+    }
+
+    .gallery-section {
+      text-align: center;
+      padding: 40px 10%;
+      background: #fff;
+      color: #333;
+    }
+
+    .gallery-section h2 {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .underline {
+      width: 60px;
+      height: 4px;
+      background: orange;
+      margin: 10px auto 30px;
+      border-radius: 2px;
+    }
+
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .contact-section {
+      background: #fff;
+      color: #333;
+      padding: 60px 10%;
+      text-align: center;
+    }
+
+    .contact-section h2 {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .underline {
+      width: 60px;
+      height: 4px;
+      background: orange;
+      margin: 10px auto 30px;
+      border-radius: 2px;
+    }
+
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+
+    .contact-info {
+      flex: 1 1 40%;
+      text-align: left;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .contact-form {
+      flex: 1 1 50%;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .contact-form button {
+      padding: 12px;
+      background: #4b1d1d;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #8b3a3a;
+    }
+
+    .footer {
+      background: #1a1a1a;
+      color: white;
+      padding: 20px 10%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    .footer a {
+      color: white;
+      text-decoration: none;
+      margin-left: 10px;
+    }
+
+    .footer-links {
+      flex: 1;
+    }
+
+    .social-icons a {
+      margin-left: 10px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="/144dd6c1-366c-46f5-a830-cd5c508d2a6e-removebg-preview.png" alt="Logo" width="30">
+      <span>Coffee</span>
+    </div>
+    <nav>
+      <a href="#">About</a>
+      <a href="#">Menu</a>
+      <a href="#">Testimonials</a>
+      <a href="#">Gallery</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="main">
+    <div class="main-text">
+      <p class="best-coffee">Best Coffee</p>
+      <h1>Make your day great with our special coffee!</h1>
+      <p>Welcome to our coffee paradise, where every bean tells a story and every cup sparks joy.</p>
+      <div class="buttons">
+        <button class="btn-primary">Order Now</button>
+        <button class="btn-secondary">Contact Us</button>
+      </div>
+    </div>
+    <div>
+      <img src="WhatsApp_Image_2025-07-08_at_09.59.35_b268b525-removebg-preview.png" alt="Coffee Image">
+    </div>
+  </section>
+
+</body>
+<section id="about">
+  <div class="about-container">
+
+    <!-- Image -->
+    <div class="about-image">
+      <img src="https://i.pinimg.com/736x/b0/a4/7b/b0a47b1d176e807bc4fe232cb52c5a4e.jpg" alt="About Us">
+    </div>
+
+    <!-- Text -->
+    <div class="about-text">
+      <h2>ABOUT US</h2>
+      <div class="underline"></div>
+      <p>
+        At Coffee House in Berndorf, Germany, we pride ourselves on being a go-to destination for coffee lovers and
+        conversation seekers alike.
+        We're dedicated to providing an exceptional coffee experience in a cozy and inviting atmosphere, where guests
+        can relax, unwind, and enjoy their time in comfort.
+      </p>
+      <div class="social-icons">
+        <i class="fa-regular fa-circle-user"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-x-twitter"></i>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="menu">
+  <div class="menu-section">
+    <h2>OUR MENU</h2>
+    <div class="underline"></div>
+
+    <div class="menu-items">
+      <div class="menu-card">
+        <img src="https://i.pinimg.com/736x/17/91/d0/1791d067e19b17d6dfa987249eac5a29.jpg" alt="Hot Beverages">
+        <h3>Hot Beverages</h3>
+        <p>Wide range of Steaming hot coffee to make you fresh and light.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://i.pinimg.com/736x/18/da/2f/18da2fad7461d22ec47f3a8d7da6e7b3.jpg" alt="Cold Beverages">
+        <h3>Cold Beverages</h3>
+        <p>Creamy and frothy cold coffee to make you cool.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://i.pinimg.com/736x/5c/6e/73/5c6e73a6a83fe7a7fc7cc6ce10407d63.jpg" alt="Refreshment">
+        <h3>Refreshment</h3>
+        <p>Fruit and icy refreshing drink to make feel refresh.</p>
+      </div>
+
+
+      <div class="menu-card">
+        <img src="https://i.pinimg.com/736x/93/66/b7/9366b7009eb0e451d50c7c857567176a.jpg" alt="Special Combos">
+        <h3>Special Combos</h3>
+        <p>Your favorite eating and drinking combinations.</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://i.pinimg.com/736x/50/87/0b/50870b77b0ab6ed969a9a43b2d4ddfbc.jpg" alt="Dessert">
+        <h3>Dessert</h3>
+        <p>Satiate your palate and take you on a culinary treat.</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://i.pinimg.com/736x/ae/a7/76/aea77686ef7abd6b426332cf3018e095.jpg" alt="Burger & Fries">
+        <h3>Burger & French Fries</h3>
+        <p>Quick bites to satisfy your small size hunger.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+</div>
+
+</section>
+<section id="testimonials">
+  <div class="testimonial-section">
+    <h2>TESTIMONIALS</h2>
+    <div class="underline"></div>
+
+    <div class="testimonial-wrapper">
+
+      <div class="arrow left">&#10094;</div>
+
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/43/e6/6d/43e66d11d2a3c92e00a8449fd7a2ebc9.jpg" alt="James Wilson">
+        <h3>arjun pndtt</h3>
+        <p>"Great espresso blend! Smooth and bold flavor. Fast shipping too!"</p>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/bf/50/e2/bf50e22082af5810b2976308c721ee5b.jpg" alt="Michael Brown">
+        <h3>amn kasli</h3>
+        <p>"Fantastic mocha flavor. Fresh and aromatic. Quick shipping!"</p>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/72/14/6f/72146f779884b2091e42c95a84b34595.jpg" alt="Emily Harris">
+        <h3>rahul yadav</h3>
+        <p>"Excellent quality! Fresh beans and quick delivery. Highly recommend."</p>
+      </div>
+
+
+      <div class="arrow right">&#10095;</div>
+    </div>
+
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div>
+</section>
+<section class="gallery-section">
+  <h2>GALLERY</h2>
+  <div class="underline"></div>
+  <div class="gallery">
+    <img src="https://i.pinimg.com/1200x/c4/73/7e/c4737e013a673e196416210867f9b1f8.jpg" alt="Coffee">
+    <img src="https://i.pinimg.com/736x/e7/54/48/e754480a2b97ed432d07b9bdb3a2d99b.jpg" alt="Breakfast">
+    <img src="https://i.pinimg.com/736x/93/66/b7/9366b7009eb0e451d50c7c857567176a.jpg" alt="Smoothies">
+    <img src="https://i.pinimg.com/736x/57/e3/db/57e3dbbb4ef44b265cdabacb17cc9056.jpg" alt="Meal 1">
+    <img src="https://i.pinimg.com/1200x/64/ad/92/64ad927be8230b49ead2e132e981e2bc.jpg" alt="Meal 2">
+    <img src="https://i.pinimg.com/736x/f2/55/40/f2554052524946b15996540517849e67.jpg" alt="Pastry">
+    <img src="https://i.pinimg.com/1200x/5d/3a/17/5d3a1747f96ca36071d7d0e5a41cceff.jpg" alt="badamshake">
+    <img src="https://i.pinimg.com/736x/37/b6/60/37b660cb40988dda83c8d345f62c83da.jpg" alt="pizza">
+  </div>
+</section>
+<section id="contact" class="contact-section">
+  <h2>CONTACT US</h2>
+  <div class="underline"></div>
+
+  <div class="contact-container">
+    <!-- Contact Details -->
+    <div class="contact-info">
+      <p>📍24/7 room facalities available</p>
+      <p>📍mansa mata stand dantil 303107</p>
+      <p>📧 bestcoffe@3344</p>
+      <p>📞 6378405739</p>
+      <p>⏰ Monday - Friday: 9:00 AM - 5:00 PM</p>
+      <p>⏰ Saturday: 10:00 AM - 3:00 PM</p>
+      <p>⛔ Sunday: Closed</p>
+      <p>🌐 www.best-coffe.com</p>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea placeholder="Your message" rows="5" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <p>© 2026 new Coffee Shop</p>
+  <div class="footer-links">
+    <a href="#">Privacy policy</a> •
+    <a href="#">Refund policy</a>
+  </div>
+  <div class="social-icons">
+    <a href="#">🌐</a>
+    <a href="#">📸</a>
+    <a href="#">✖</a>
+  </div>
+</footer>
+
+</html>
